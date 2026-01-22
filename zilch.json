@@ -1,0 +1,9 @@
+{
+  "v": 1,
+  "name": "Disc AI Pro",
+  "avatar": "daadmWnaKcaascemW",
+  "preferredColor": "cerulean",
+  "language": "python.3",
+  "game": "chess",
+  "run": "python3 -u ./main.py"
+}
